@@ -1,293 +1,206 @@
-<div align="center">
-  <br />
-    <a href="https://youtu.be/mJ3bGvy0WAY?feature=shared" target="_blank">
-      <img src="https://github.com/adrianhajdin/project_react_native_jobs/assets/151519281/e7514725-0706-4080-bee4-b042554dabf7" alt="Project Banner">
-    </a>
-  <br />
+# JobSift - React Native Job Search App
 
-  <div>
-    <img src="https://img.shields.io/badge/-React_Native-black?style=for-the-badge&logoColor=white&logo=react&color=61DAFB" alt="react.js" />
-    <img src="https://img.shields.io/badge/-Expo-black?style=for-the-badge&logoColor=white&logo=expo&color=000020" alt="expo" />
-  </div>
+A modern React Native job search application built with Expo Router and RapidAPI JSearch.
 
-  <h3 align="center">React Native Job Finder App</h3>
+## Features
 
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
-</div>
+- 🔍 **Job Search**: Search for jobs by keywords and job types
+- 📱 **Popular Jobs**: Browse trending job opportunities
+- 🏢 **Nearby Jobs**: Find jobs in your area
+- 📋 **Job Details**: View comprehensive job information including:
+  - Company details and logo
+  - Job description
+  - Qualifications
+  - Responsibilities
+- 💼 **Apply for Jobs**: Direct application links to job postings
+- 🎨 **Modern UI**: Clean and intuitive user interface
+- 📱 **Cross-platform**: Works on iOS, Android, and Web
 
-## 📋 <a name="table">Table of Contents</a>
+## Tech Stack
 
-1. 🤖 [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🕸️ [Snippets](#snippets)
-6. 🔗 [Links](#links)
-7. 🚀 [More](#more)
+- **React Native** - Mobile app framework
+- **Expo Router** - File-based routing
+- **RapidAPI JSearch** - Job search API
+- **Axios** - HTTP client
+- **Expo Font** - Custom font loading
 
-## 🚨 Tutorial
+## Prerequisites
 
-This repository contains the code corresponding to an in-depth tutorial available on our YouTube channel, <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a>. 
+- Node.js (v16 or higher)
+- npm or yarn
+- Expo CLI
+- iOS Simulator (for iOS development)
+- Android Studio (for Android development)
 
-If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
+## Installation
 
-<a href="https://youtu.be/mJ3bGvy0WAY?feature=shared" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd project_react_native_jobs
+   ```
 
-## <a name="introduction">🤖 Introduction</a>
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-A hands-on experience in React Native development, from understanding the basics to building a feature-rich app with a focus on UI/UX, external data integration, and best practices.
+3. **Set up RapidAPI Key**
+   
+   You need to get a RapidAPI key from [RapidAPI JSearch](https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch/):
+   
+   - Sign up for a RapidAPI account
+   - Subscribe to the JSearch API
+   - Copy your API key
+   
+   Then update the API key in these files:
+   - `hook/useFetch.js` (line 12)
+   - `app/search/[id].js` (line 25)
+   
+   Replace `'YOUR_RAPIDAPI_KEY_HERE'` with your actual API key.
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over 27k+ members. It's a place where people help each other out.
+4. **Start the development server**
+   ```bash
+   npx expo start
+   ```
 
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
+5. **Run on your preferred platform**
+   - Press `i` for iOS simulator
+   - Press `a` for Android emulator
+   - Press `w` for web browser
+   - Scan QR code with Expo Go app on your phone
 
-## <a name="tech-stack">⚙️ Tech Stack</a>
+## Project Structure
 
-- Node.js
-- React Native
-- Axios
-- Expo
-- Stylesheet
-
-## <a name="features">🔋 Features</a>
-
-👉 **Visually Appealing UI/UX Design**: Develop an aesthetically pleasing user interface using React Native components.
-
-👉 **Third Party API Integration**: Fetch data from an external API and seamlessly integrate it into the app.
-
-👉 **Search & Pagination Functionality**: Implement search functionality and pagination for efficient data navigation.
-
-👉 **Custom API Data Fetching Hooks**:Create custom hooks for streamlined and reusable API data fetching.
-
-👉 **Dynamic Home Page**: Explore diverse jobs from popular and nearby locations across different categories.
-
-👉 **Browse with Ease on Explore Page**: Page: Navigate through various jobs spanning different categories and types.
-
-👉 **Detailed Job Insights**: View comprehensive job details, including application links, salary info, responsibilities, and qualifications.
-
-👉 **Tailored Job Exploration**: Find jobs specific to a particular title 
-
-👉 **Robust Loading and Error Management**: Ensure effective handling of loading processes and error scenarios. 
-
-👉 **Optimized for All Devices**: A responsive design for a seamless user experience across various devices.
-
-and many more, including code architecture and reusability 
-
-## <a name="quick-start">🤸 Quick Start</a>
-
-Follow these steps to set up the project locally on your machine.
-
-**Prerequisites**
-
-Make sure you have the following installed on your machine:
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
-
-**Cloning the Repository**
-
-```bash
-git clone https://github.com/adrianhajdin/project_react_native_jobs.git
-cd project_react_native_jobs
+```
+project_react_native_jobs/
+├── app/                    # Expo Router pages
+│   ├── _layout.js         # Root layout
+│   ├── home.js            # Home screen
+│   ├── job-details/       # Job details pages
+│   └── search/            # Search results pages
+├── components/            # Reusable components
+│   ├── common/           # Shared components
+│   ├── home/             # Home screen components
+│   └── jobdetails/       # Job details components
+├── constants/            # App constants and theme
+├── hook/                 # Custom hooks
+├── utils/                # Utility functions
+└── assets/              # Images, fonts, and icons
 ```
 
-**Installation**
+## Key Components
 
-Install the project dependencies using npm:
+### Home Screen (`app/home.js`)
+- Welcome section with search functionality
+- Popular jobs carousel
+- Nearby jobs list
 
-```bash
-npm install
-```
+### Job Details (`app/job-details/[id].js`)
+- Company information
+- Job description tabs
+- Qualifications and responsibilities
+- Apply button
 
-**Set Up Environment Variables**
+### Search Results (`app/search/[id].js`)
+- Search results with pagination
+- Job cards with navigation
 
-Create a new file named `.env` in the root of your project and add the following content:
+## API Integration
 
-```env
-X-RapidAPI-Key=
-```
+The app uses the RapidAPI JSearch API for job data:
 
-Replace the placeholder values with your actual credentials. You can obtain these credentials by signing up on the [RapidAPI website](https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch).
+- **Search Jobs**: `GET /search` - Search for jobs by query
+- **Job Details**: `GET /job-details` - Get detailed job information
 
-**Running the Project**
+## Customization
 
-```bash
-npm start
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the project.
-
-## <a name="snippets">🕸️ Snippets</a>
-
-<details>
-<summary><code>Search.js</code></summary>
+### Colors
+Edit `constants/theme.js` to customize the app's color scheme:
 
 ```javascript
-import React, { useEffect, useState } from 'react'
-import { ActivityIndicator, FlatList, Image, TouchableOpacity, View } from 'react-native'
-import { Stack, useRouter, useSearchParams } from 'expo-router'
-import { Text, SafeAreaView } from 'react-native'
-import axios from 'axios'
-
-import { ScreenHeaderBtn, NearbyJobCard } from '../../components'
-import { COLORS, icons, SIZES } from '../../constants'
-import styles from '../../styles/search'
-
-const JobSearch = () => {
-    const params = useSearchParams();
-    const router = useRouter()
-
-    const [searchResult, setSearchResult] = useState([]);
-    const [searchLoader, setSearchLoader] = useState(false);
-    const [searchError, setSearchError] = useState(null);
-    const [page, setPage] = useState(1);
-
-    const handleSearch = async () => {
-        setSearchLoader(true);
-        setSearchResult([])
-
-        try {
-            const options = {
-                method: "GET",
-                url: `https://jsearch.p.rapidapi.com/search`,
-                headers: {
-                    "X-RapidAPI-Key": '',
-                    "X-RapidAPI-Host": "jsearch.p.rapidapi.com",
-                },
-                params: {
-                    query: params.id,
-                    page: page.toString(),
-                },
-            };
-
-            const response = await axios.request(options);
-            setSearchResult(response.data.data);
-        } catch (error) {
-            setSearchError(error);
-            console.log(error);
-        } finally {
-            setSearchLoader(false);
-        }
-    };
-
-    const handlePagination = (direction) => {
-        if (direction === 'left' && page > 1) {
-            setPage(page - 1)
-            handleSearch()
-        } else if (direction === 'right') {
-            setPage(page + 1)
-            handleSearch()
-        }
-    }
-
-    useEffect(() => {
-        handleSearch()
-    }, [])
-
-    return (
-        <SafeAreaView style={{ flex: 1, backgroundColor: COLORS.lightWhite }}>
-            <Stack.Screen
-                options={{
-                    headerStyle: { backgroundColor: COLORS.lightWhite },
-                    headerShadowVisible: false,
-                    headerLeft: () => (
-                        <ScreenHeaderBtn
-                            iconUrl={icons.left}
-                            dimension='60%'
-                            handlePress={() => router.back()}
-                        />
-                    ),
-                    headerTitle: "",
-                }}
-            />
-
-            <FlatList
-                data={searchResult}
-                renderItem={({ item }) => (
-                    <NearbyJobCard
-                        job={item}
-                        handleNavigate={() => router.push(`/job-details/${item.job_id}`)}
-                    />
-                )}
-                keyExtractor={(item) => item.job_id}
-                contentContainerStyle={{ padding: SIZES.medium, rowGap: SIZES.medium }}
-                ListHeaderComponent={() => (
-                    <>
-                        <View style={styles.container}>
-                            <Text style={styles.searchTitle}>{params.id}</Text>
-                            <Text style={styles.noOfSearchedJobs}>Job Opportunities</Text>
-                        </View>
-                        <View style={styles.loaderContainer}>
-                            {searchLoader ? (
-                                <ActivityIndicator size='large' color={COLORS.primary} />
-                            ) : searchError && (
-                                <Text>Oops something went wrong</Text>
-                            )}
-                        </View>
-                    </>
-                )}
-                ListFooterComponent={() => (
-                    <View style={styles.footerContainer}>
-                        <TouchableOpacity
-                            style={styles.paginationButton}
-                            onPress={() => handlePagination('left')}
-                        >
-                            <Image
-                                source={icons.chevronLeft}
-                                style={styles.paginationImage}
-                                resizeMode="contain"
-                            />
-                        </TouchableOpacity>
-                        <View style={styles.paginationTextBox}>
-                            <Text style={styles.paginationText}>{page}</Text>
-                        </View>
-                        <TouchableOpacity
-                            style={styles.paginationButton}
-                            onPress={() => handlePagination('right')}
-                        >
-                            <Image
-                                source={icons.chevronRight}
-                                style={styles.paginationImage}
-                                resizeMode="contain"
-                            />
-                        </TouchableOpacity>
-                    </View>
-                )}
-            />
-        </SafeAreaView>
-    )
-}
-
-export default JobSearch
+const COLORS = {
+  primary: "#312651",
+  secondary: "#444262",
+  tertiary: "#FF7754",
+  // ... more colors
+};
 ```
-</details>
 
-## <a name="links">🔗 Links</a>
+### Fonts
+The app uses DM Sans font family. Font files are in `assets/fonts/`.
 
-Models and Assets used in the project can be found [here](https://drive.google.com/file/d/1VGr3R-3uta9xNj17eRHMxTELhtE2LaCm/view)
+## Troubleshooting
 
-## <a name="more">🚀 More</a>
+### Common Issues
 
-**Advance your skills with Next.js 14 Pro Course**
+1. **API Key Error**: Make sure you've added your RapidAPI key to the files mentioned above.
 
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with detailed explanations, cool features, and exercises to boost your skills. Give it a go!
+2. **Font Loading Issues**: Ensure all font files are present in `assets/fonts/`.
 
-<a href="https://jsmastery.pro/next14" target="_blank">
-<img src="https://github.com/sujatagunale/EasyRead/assets/151519281/557837ce-f612-4530-ab24-189e75133c71" alt="Project Banner">
-</a>
+3. **Metro Bundler Issues**: Try clearing the cache:
+   ```bash
+   npx expo start --clear
+   ```
 
-<br />
-<br />
+4. **iOS Simulator Issues**: Make sure Xcode is properly installed and configured.
 
-**Accelerate your professional journey with the Expert Training program**
+## Contributing
 
-And if you're hungry for more than just a course and want to understand how we learn and tackle tech challenges, hop into our personalized masterclass. We cover best practices, different web skills, and offer mentorship to boost your confidence. Let's learn and grow together!
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-<a href="https://www.jsmastery.pro/masterclass" target="_blank">
-<img src="https://github.com/sujatagunale/EasyRead/assets/151519281/fed352ad-f27b-400d-9b8f-c7fe628acb84" alt="Project Banner">
-</a>
+## Deployment
 
-#
+### Deploy to Netlify
+
+1. **Build the web version:**
+   ```bash
+   npx expo export --platform web
+   ```
+
+2. **Deploy to Netlify:**
+   
+   **Option A: Drag and Drop (Easiest)**
+   - Go to [Netlify](https://netlify.com)
+   - Sign up/Login
+   - Drag and drop the `dist` folder to the Netlify dashboard
+   - Your site will be deployed automatically
+
+   **Option B: Using Netlify CLI**
+   ```bash
+   # Install Netlify CLI
+   npm install -g netlify-cli
+   
+   # Login to Netlify
+   netlify login
+   
+   # Deploy
+   netlify deploy --dir=dist --prod
+   ```
+
+   **Option C: Connect GitHub Repository**
+   - Push your code to GitHub
+   - Connect your GitHub repo to Netlify
+   - Netlify will automatically build and deploy on every push
+
+3. **Custom Domain (Optional):**
+   - In your Netlify dashboard, go to Site settings > Domain management
+   - Add your custom domain
+
+### Deploy to Other Platforms
+
+- **Vercel:** Similar process, just connect your GitHub repo
+- **Firebase Hosting:** Use `firebase deploy` after setting up Firebase
+- **GitHub Pages:** Push to GitHub and enable Pages in repository settings
+
+## License
+
+This project is licensed under the MIT License.
+
+## Support
+
+If you encounter any issues or have questions, please open an issue on GitHub.

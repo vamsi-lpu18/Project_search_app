@@ -23,6 +23,8 @@ const Layout = () => {
   return (
     <Stack initialRouteName="home">
       <Stack.Screen name="home" />
+      <Stack.Screen name="job-details/[id]" />
+      <Stack.Screen name="search/[id]" />
     </Stack>
   )
 };
